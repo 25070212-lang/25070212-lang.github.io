@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Categories</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 16px;
+        }
+
+        .page-title {
+            box-sizing: border-box;
+            width: 800px;
+            height: 30px;
+            padding-top: 0;
+            text-align: right;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+
+        .frame {
+            box-sizing: border-box;
+            width: 510px;
+            height: 426px;
+            max-width: calc(100% - 30px);
+            margin: 0 15px;
+            padding: 6px;
+            border: 1px solid #222;
+            background-color: #df7168;
+        }
+
+        .content {
+            box-sizing: border-box;
+            height: 100%;
+            padding: 0 9px;
+            border: 1px solid #aaa;
+            background-color: #fff;
+        }
+
+        h4 {
+            color: #f33;
+        }
+
+        .kids-books {
+            font-style: italic;
+        }
+
+        .software-books,
+        .engineering-books {
+            line-height: 21px;
+        }
+
+        .book-list-link {
+            margin-top: 16px;
+        }
+
+        .book-list-link a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .caption {
+            width: 510px;
+            max-width: 100%;
+            margin: 16px 0 0;
+            text-align: center;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <header class="page-title">Web Design and Development</header>
+    <main class="frame">
+        <section class="content">
+            <h4>Kids Category</h4>
+            <div class="kids-books">
+                <div>Where the Wild Things Are</div>
+                <div><u>Bread and Jam for Frances</u></div>
+                <div>Goodnight Moon</div>
+            </div>
+
+            <h4>Software Category</h4>
+            <div class="software-books">
+                <div>The Everything Computer Book</div>
+                <div>Easy PC's</div>
+                <div>PCs for Dummies</div>
+            </div>
+
+            <h4>Engineering Category</h4>
+            <div class="engineering-books">
+                <div><s>Civil Engineering Reference Manual</s></div>
+                <div><s>Software Development For Engineers</s></div>
+                <div><s>Perry's Chemical Engineer's Handbook</s></div>
+            </div>
+
+            <p class="book-list-link">
+                <a href="#">Click Here to View the Book List</a>
+            </p>
+        </section>
+    </main>
+    <h2 class="caption">Figure 3.8</h2>
+</body>
+</html>
